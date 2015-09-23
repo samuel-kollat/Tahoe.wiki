@@ -8,8 +8,6 @@
 * MySQL driver for C language (libmysqlclient-dev)
 * Cisco router with IOS containing OnePK support
 
-Todo
-
 ## VirtualBox
 
 Todo
