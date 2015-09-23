@@ -1,12 +1,17 @@
 ## Requirements
 
+* VirtualBox (https://www.virtualbox.org/)
+* GNS3 (http://www.gns3.com/)
+* Linux (e.g. http://www.linuxmint.com/)
+* Cisco onePK C SDK
+
 Todo
 
-## Virtual Box
+## VirtualBox
 
 Todo
 
-## GNS
+## GNS3
 
 Todo
 
