@@ -30,6 +30,11 @@ Todo
 
 Todo
 
+## Controller configuration
+
+Controller is a server running Tahoe.
+Todo
+
 ## Build
 
 Todo
