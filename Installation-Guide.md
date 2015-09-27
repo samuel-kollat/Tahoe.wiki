@@ -54,11 +54,15 @@ Todo
 
 Simply build tahoe
 
-`make`
+```
+make
+```
 
 and run it
 
-`./bin/tahoe config.dat`
+```
+./bin/tahoe config.dat
+```
 
 ## Solution without virtualization
 
