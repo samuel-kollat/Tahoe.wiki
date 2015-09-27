@@ -56,4 +56,4 @@ Todo
 
 ## Solution without virtualization
 
-Todo
+It is also possible to leave out any virtualization and run OMS in real environment. You need Cisco router with IOS support for OnePK, linux server (or UCS) able to run Tahoe and MySQL database and hosting for Colorado. The database could be anywhere, in UCS, linux server, hosting, cloud. 
