@@ -52,7 +52,13 @@ Todo
 
 ## Run
 
-Todo
+Simply build tahoe
+
+`make`
+
+and run it
+
+`./bin/tahoe config.dat`
 
 ## Solution without virtualization
 
