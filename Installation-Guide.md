@@ -22,6 +22,8 @@ Todo
 
 ## Database
 
+Create two MySQL databases from schema in [Nevada](https://github.com/samuel-kollat/Nevada). First database is for Tahoe configuration and second is for Colorado models and its purpose is to store results of network traffic analysis. 
+
 ### Tahoe
 
 Todo
