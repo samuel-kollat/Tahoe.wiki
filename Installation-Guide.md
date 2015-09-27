@@ -56,7 +56,7 @@ Todo
 
 ## Run
 
-Simply build tahoe
+Simply build Tahoe
 
 ```
 make
@@ -67,6 +67,8 @@ and run it
 ```
 ./bin/tahoe config.dat
 ```
+
+Colorado can be run from Visual Studio by simple Build & Run (F5) or you can deploy it to any server able to run ASP.NET MVC 5.
 
 ## Solution without virtualization
 
