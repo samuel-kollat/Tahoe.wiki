@@ -50,6 +50,18 @@ Todo
 
 ### Tahoe
 
+Edit https://github.com/samuel-kollat/Tahoe/blob/master/src/config.dat according to your database settings.
+
+Section
+
+```
+[APPLICATION]
+id=
+```
+
+should contain id of an application you configured in your database and you would like to run.
+
+
 ### Colorado
 
 Edit https://github.com/samuel-kollat/Colorado/blob/master/Colorado/Web.config#L14 according to your database settings.
