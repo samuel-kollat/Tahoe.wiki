@@ -16,11 +16,13 @@
 
 ## GNS3
 
-Todo
+Link: Todo
+
+Open project in GNS3. Probably you will not have same network adapters set, so please just adjust your adapter settings.
 
 ## Router configuration
 
-Todo
+Link: Todo
 
 ## Database
 
@@ -28,11 +30,11 @@ Create two MySQL databases from schema in [Nevada](https://github.com/samuel-kol
 
 ### Tahoe
 
-Todo
+Link: Todo
 
 ### Colorado
 
-Todo
+Link: Todo
 
 ## Cisco OnePK
 
