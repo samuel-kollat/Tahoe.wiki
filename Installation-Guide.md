@@ -48,7 +48,11 @@ Todo
 
 ## Configuration
 
-Todo
+### DPSS
+
+### Tahoe
+
+### Colorado
 
 ## Run
 
