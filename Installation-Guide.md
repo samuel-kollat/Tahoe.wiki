@@ -16,13 +16,17 @@
 
 ## GNS3
 
-Link: Todo
+Link: https://github.com/samuel-kollat/Nevada/tree/master/GNS3
 
 Open project in GNS3. Probably you will not have same network adapters set, so please just adjust your adapter settings.
 
 ## Router configuration
 
-Link: Todo
+Link: https://github.com/samuel-kollat/Nevada/tree/master/Cisco
+
+You will probably need own keys:
+* https://communities.cisco.com/docs/DOC-50769
+* https://communities.cisco.com/docs/DOC-51962 (bottom of the article - disable remote validation)
 
 ## Database
 
@@ -30,11 +34,11 @@ Create two MySQL databases from schema in [Nevada](https://github.com/samuel-kol
 
 ### Tahoe
 
-Link: Todo
+Link: https://github.com/samuel-kollat/Nevada/tree/master/Database
 
 ### Colorado
 
-Link: Todo
+Link: https://github.com/samuel-kollat/Nevada/tree/master/Database
 
 ## Cisco OnePK
 
