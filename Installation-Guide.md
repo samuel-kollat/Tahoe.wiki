@@ -52,6 +52,8 @@ Todo
 
 ### Colorado
 
+Edit https://github.com/samuel-kollat/Colorado/blob/master/Colorado/Web.config#L14 according to your database settings.
+
 ## Run
 
 Simply build Tahoe
