@@ -12,7 +12,7 @@
 
 1. Install linux on a new machine
 2. (Optional) Create multiple machines running linux/any other OS, so you can simulate network and test OMS
-3. First network adapter of each machine must have it cable set to "enabled" and set to "not attached"
+3. First network adapter of each machine must have its cable set to "enabled" and set to "not attached"
 
 ## GNS3
 
