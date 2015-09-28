@@ -50,6 +50,14 @@ Install Cisco OnePK C SDK, 64bit version (link in Requirements section). It shou
 
 ### DPSS
 
+Navigate to Cisco OnePK C SDK folder and go to _bin_ subdirectory. Edit dpss.conf by setting at least:
+
+* LOCAL_IP
+* GROUP_NAME
+* USER_NAME
+* TRANSPORT (set it to _raw_)
+* SENDER_ID (set it to value _2_ or above)
+
 ### Tahoe
 
 Edit https://github.com/samuel-kollat/Tahoe/blob/master/src/config.dat according to your database settings.
