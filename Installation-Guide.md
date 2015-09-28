@@ -28,6 +28,8 @@ You will probably need own keys:
 * https://communities.cisco.com/docs/DOC-50769
 * https://communities.cisco.com/docs/DOC-51962 (bottom of the article - disable remote validation)
 
+Please use this certificate (key) generator: https://github.com/samuel-kollat/Nevada/tree/master/Cert
+
 ## Database
 
 Create two MySQL databases from schema in [Nevada](https://github.com/samuel-kollat/Nevada). First database is for Tahoe configuration and second is for Colorado models and its purpose is to store results of network traffic analysis. 
