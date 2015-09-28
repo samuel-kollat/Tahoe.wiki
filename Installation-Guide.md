@@ -44,7 +44,7 @@ Link: https://github.com/samuel-kollat/Nevada/tree/master/Database
 
 ## Cisco OnePK
 
-Todo
+Install Cisco OnePK C SDK, 64bit version (link in Requirements section). It should install to _/opt/cisco/onep/c64/sdk-c64-1.3.0.181/c/_ or similar path.
 
 ## Configuration
 
