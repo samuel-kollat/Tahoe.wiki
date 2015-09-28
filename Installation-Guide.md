@@ -46,6 +46,12 @@ Link: https://github.com/samuel-kollat/Nevada/tree/master/Database
 
 Install Cisco OnePK C SDK, 64bit version (link in Requirements section). It should install to _/opt/cisco/onep/c64/sdk-c64-1.3.0.181/c/_ or similar path.
 
+Set global variable to this path:
+
+```
+export ONEP_SDK="/opt/cisco/onep/c64/sdk-c64-1.3.0.181/"
+```
+
 ## Configuration
 
 ### DPSS
@@ -77,6 +83,12 @@ should contain id of an application you configured in your database and you woul
 Edit https://github.com/samuel-kollat/Colorado/blob/master/Colorado/Web.config#L14 according to your database settings.
 
 ## Run
+
+Start DPSS
+
+```
+${ONEP_SDK}c/bin/dpss_mp -c ${ONEP_SDK}c/bin/dpss.conf --fg &
+```
 
 Simply build Tahoe
 
